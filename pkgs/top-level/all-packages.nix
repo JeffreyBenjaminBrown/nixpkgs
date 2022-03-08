@@ -13732,6 +13732,8 @@ with pkgs;
   supercollider_scel = supercollider.override { useSCEL = true; };
 
   sc3-plugins = callPackage ../development/libraries/sc3-plugins { };
+  libmonome   = callPackage ../development/libraries/libmonome   { };
+  serialosc   = callPackage ../development/libraries/serialosc   { };
 
   taktuk = callPackage ../applications/networking/cluster/taktuk { };
 
