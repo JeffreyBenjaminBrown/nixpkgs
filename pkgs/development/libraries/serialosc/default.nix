@@ -5,7 +5,7 @@
 # Built with sagacious help from Robert Kovacsics (@KoviRobi):
 # https://discourse.nixos.org/t/nix-build-fails-because-python-wants-something-thats-unavailable-without-saying-what-it-wants/5675/4
 
-{ stdenv, libmonome, liblo, fetchgit, python3, wafHook, libudev, udev, systemd, avahi-compat, avahi
+{ stdenv, libmonome, liblo, fetchgit, python3, wafHook, udev, systemd, avahi-compat, avahi
   #, git, less
 , libuv
 }:
@@ -41,7 +41,6 @@ stdenv.mkDerivation rec {
     avahi-compat
     liblo
     libmonome
-    libudev
     python3
     systemd
     udev

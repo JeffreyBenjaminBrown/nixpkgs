@@ -26,7 +26,7 @@
 # pkgs/tools/networking/weighttp/default.nix
 
 
-{ stdenv, libudev, liblo, fetchgit, python3, wafHook}:
+{ stdenv, udev, liblo, fetchgit, python3, wafHook}:
 
 stdenv.mkDerivation rec {
   name = "libmonome";
@@ -41,7 +41,7 @@ stdenv.mkDerivation rec {
   nativeBuildInputs = [ wafHook ];
   buildInputs = [
     liblo
-    libudev
+    udev
     python3
   ];
 }
